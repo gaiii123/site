@@ -1,0 +1,69 @@
+{
+  "checks": [
+    "All nine requested viewport widths: no page or content overflow",
+    "Service accordion and contact project-type preselection",
+    "Required/whitespace/email validation, brief generation, download, clipboard, edit and clear",
+    "Order quantities, sample switching, approve/reset, route choice and dispatch/reset",
+    "Scroll-driven process path changes",
+    "Mobile menu keyboard containment, Escape, focus restoration, scroll lock and anchor navigation",
+    "Reduced motion and privacy dialog"
+  ],
+  "layouts": [
+    {
+      "width": 320,
+      "scroll": 320,
+      "overflow": []
+    },
+    {
+      "width": 375,
+      "scroll": 375,
+      "overflow": []
+    },
+    {
+      "width": 390,
+      "scroll": 390,
+      "overflow": []
+    },
+    {
+      "width": 430,
+      "scroll": 430,
+      "overflow": []
+    },
+    {
+      "width": 768,
+      "scroll": 768,
+      "overflow": []
+    },
+    {
+      "width": 1024,
+      "scroll": 1024,
+      "overflow": []
+    },
+    {
+      "width": 1280,
+      "scroll": 1280,
+      "overflow": []
+    },
+    {
+      "width": 1440,
+      "scroll": 1440,
+      "overflow": []
+    },
+    {
+      "width": 1920,
+      "scroll": 1920,
+      "overflow": []
+    }
+  ],
+  "errors": [],
+  "broken": [],
+  "axe": {
+    "passes": 27,
+    "violations": []
+  },
+  "metrics": {
+    "lcp": 548,
+    "cls": 0,
+    "resourceBytes": 130323
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "name": "zerofold-site",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node scripts/serve.mjs",
+    "build": "node scripts/build.mjs",
+    "preview": "node scripts/serve.mjs --dist",
+    "art": "node scripts/generate-art.mjs",
+    "check": "node --check main.js && node --check motion.js && node --check lab.js",
+    "test:browser": "node scripts/test-browser.mjs"
+  }
+}
